@@ -1,0 +1,76 @@
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+dist/
+dist-ssr/
+*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# AWS
+.aws/
+/markdowns
+/backend/Dump
+/backend/sample_images
+/backend/Sneaky_10_games
+/backend/Tyler1
+/backend/Sneaky_10_games.zip
+/backend/Sneaky_data
+.claude
+/backend/fetch_match_timelines.py
+/backend/fetch_sneaky_bulk_matches.py
+/backend/fetch_sneaky_complete_data.py
+/backend/fetch_sneaky_organized_data.py
+/backend/generate_year_recap_data.py
+/backend/.venv/
+/backend/source-config.json
+/backend/instance-config.json
+/frontend/amplify
